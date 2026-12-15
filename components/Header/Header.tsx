@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle/ThemeToggle";
 
-import { APP_BASE_URL } from "@/lib/config";
+import { APP_BASE_URL, PARTNERS_BASE_URL } from "@/lib/config";
 
 export const FEATURE_LINKS = [
   {
@@ -202,19 +202,15 @@ export default function Header() {
                 Pricing
               </Link>
 
-              <Link
-                href="/partners"
-                className={`px-3.5 py-2 xl:px-4.5 xl:py-2.5 rounded-xl text-xs xl:text-sm 2xl:text-base font-semibold transition-all inline-flex items-center gap-1.5 ${
-                  pathname === "/partners"
-                    ? "bg-slate-100 dark:bg-slate-800 text-blue-600 dark:text-blue-400 font-bold"
-                    : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-900"
-                }`}
+              <a
+                href={PARTNERS_BASE_URL}
+                className="px-3.5 py-2 xl:px-4.5 xl:py-2.5 rounded-xl text-xs xl:text-sm 2xl:text-base font-semibold text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white hover:bg-slate-50 dark:hover:bg-slate-900 transition-all inline-flex items-center gap-1.5"
               >
                 <span>Partners</span>
                 <span className="px-1.5 py-0.5 rounded-full text-[9px] xl:text-[10px] font-extrabold uppercase bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 border border-emerald-200/80 dark:border-emerald-800/80 leading-none">
                   20%
                 </span>
-              </Link>
+              </a>
 
               <Link
                 href="/about"
@@ -322,20 +318,16 @@ export default function Header() {
                 Pricing &amp; Calculator
               </Link>
 
-              <Link
-                href="/partners"
+              <a
+                href={PARTNERS_BASE_URL}
                 onClick={() => setMobileMenuOpen(false)}
-                className={`flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold transition-all ${
-                  pathname === "/partners"
-                    ? "bg-slate-100 dark:bg-slate-800 text-blue-600 dark:text-blue-400 font-bold"
-                    : "text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900"
-                }`}
+                className="flex items-center justify-between px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-900 transition-all"
               >
                 <span>Partner Program</span>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-extrabold uppercase bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 border border-emerald-200/80 dark:border-emerald-800/80">
                   Earn 20%
                 </span>
-              </Link>
+              </a>
 
               <Link
                 href="/about"
