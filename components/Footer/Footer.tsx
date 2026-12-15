@@ -16,7 +16,7 @@ import {
   FaTiktok,
   FaWhatsapp,
 } from "react-icons/fa6";
-import { APP_BASE_URL, isTestnet, NETWORK_NAME, BLOCK_EXPLORER_URL } from "@/lib/config";
+import { APP_BASE_URL, PARTNERS_BASE_URL, isTestnet, NETWORK_NAME, BLOCK_EXPLORER_URL } from "@/lib/config";
 
 const SOCIAL_LINKS = [
   {
@@ -200,15 +200,15 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link
-                  href="/partners"
+                <a
+                  href={PARTNERS_BASE_URL}
                   className="hover:text-blue-600 dark:hover:text-white transition-colors inline-flex items-center gap-1.5"
                 >
                   <span>Partner Program &amp; Affiliates</span>
                   <span className="px-1.5 py-0.5 rounded-md text-[9px] font-extrabold uppercase bg-emerald-50 dark:bg-emerald-950/80 text-emerald-600 dark:text-emerald-400 border border-emerald-200/80 dark:border-emerald-800/80 leading-none">
                     Earn 20%
                   </span>
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
