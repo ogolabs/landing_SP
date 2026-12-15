@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { detectUserCurrency, convertNgnPrice, UserCurrencyInfo, OVERAGE_FEE_NGN } from "@/lib/currency";
-import { APP_BASE_URL } from "@/lib/config";
+import { APP_BASE_URL, PARTNERS_BASE_URL } from "@/lib/config";
 import Header from "@/components/Header/Header";
 import Footer from "@/components/Footer/Footer";
 import InteractiveFeatureFlow from "@/components/Home/InteractiveFeatureFlow";
@@ -37,7 +37,7 @@ export default function Home() {
   const workspaceUrl = `${APP_BASE_URL}/workspace`;
   const vendorsUrl = `${APP_BASE_URL}/workspace?tab=vendors`;
   const teamUrl = `${APP_BASE_URL}/settings`;
-  const partnerPortalUrl = `${APP_BASE_URL}/partners/dashboard`;
+  const partnerPortalUrl = `${PARTNERS_BASE_URL}/dashboard`;
 
   const overageText = userCurrency
     ? `universal ${convertNgnPrice(OVERAGE_FEE_NGN, userCurrency).formattedLocal} overage fees`
