@@ -9,6 +9,13 @@ export const APP_BASE_URL = (
     : "https://app.sellerpadi.com")
 ).replace(/\/$/, "");
 
+export const PARTNERS_BASE_URL = (
+  process.env.NEXT_PUBLIC_PARTNERS_URL ||
+  (process.env.NODE_ENV === "development"
+    ? "http://localhost:3003"
+    : "https://partners.sellerpadi.com")
+).replace(/\/$/, "");
+
 export const isTestnet =
   process.env.NEXT_PUBLIC_NETWORK?.toLowerCase() !== "mainnet";
 
