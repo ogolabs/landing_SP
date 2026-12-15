@@ -37,7 +37,6 @@ export default function Home() {
   const workspaceUrl = `${APP_BASE_URL}/workspace`;
   const vendorsUrl = `${APP_BASE_URL}/workspace?tab=vendors`;
   const teamUrl = `${APP_BASE_URL}/settings`;
-  const partnersUrl = `${APP_BASE_URL}/partners`;
   const partnerPortalUrl = `${APP_BASE_URL}/partners/dashboard`;
 
   const overageText = userCurrency
@@ -583,13 +582,13 @@ export default function Home() {
               </div>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 shrink-0 relative z-10 w-full lg:w-auto">
-                <a
-                  href={partnersUrl}
+                <Link
+                  href="/partners"
                   className="bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs sm:text-sm xl:text-base py-3 px-5 xl:py-4 xl:px-6 rounded-xl transition-all shadow-xs inline-flex items-center justify-center gap-2 cursor-pointer"
                 >
                   <span>Become a Partner</span>
                   <ArrowRight className="w-4 h-4" />
-                </a>
+                </Link>
                 <a
                   href={partnerPortalUrl}
                   className="bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-xs sm:text-sm xl:text-base py-3 px-5 xl:py-4 xl:px-6 rounded-xl transition-all inline-flex items-center justify-center gap-2 cursor-pointer"
