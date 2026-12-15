@@ -16,7 +16,7 @@ import {
   UserCurrencyInfo,
   PLAN_TIERS,
 } from "@/lib/currency";
-import { APP_BASE_URL } from "@/lib/config";
+import { APP_BASE_URL, PARTNERS_BASE_URL } from "@/lib/config";
 
 export default function PartnersPublicPage() {
   const [userCurrency, setUserCurrency] = useState<UserCurrencyInfo | null>(null);
@@ -70,8 +70,8 @@ export default function PartnersPublicPage() {
   const total2YearEarnings =
     Math.round(totalMonthlyEarnings * 24 * 100) / 100;
 
-  const partnerJoinUrl = `${APP_BASE_URL}/partners/join`;
-  const partnerDashboardUrl = `${APP_BASE_URL}/partners/dashboard`;
+  const partnerJoinUrl = `${PARTNERS_BASE_URL}/join`;
+  const partnerDashboardUrl = `${PARTNERS_BASE_URL}/dashboard`;
 
   return (
     <div className="min-h-screen bg-slate-50 dark:bg-[#0B1220] text-slate-900 dark:text-slate-100 flex flex-col selection:bg-blue-600 selection:text-white">
