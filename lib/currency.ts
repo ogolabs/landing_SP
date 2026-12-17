@@ -325,32 +325,32 @@ export const PLAN_TIERS: Record<string, PlanTierConfig> = {
   business_2500: {
     id: "business_2500",
     name: "Business",
-    ngnMonthly: 5000,
-    usdMonthly: 6.07,
-    ngnYearly: 57000, // ₦5,000 * 12 * 0.95 = ₦57,000 (Save ₦3,000)
-    usdYearly: 69.2, // $6.07 * 12 * 0.95 = $69.20 (Save $3.64)
+    ngnMonthly: 10000,
+    usdMonthly: 10.0,
+    ngnYearly: 114000, // ₦10,000 * 12 * 0.95 = ₦114,000 (Save ₦6,000)
+    usdYearly: 114.0, // $10.00 * 12 * 0.95 = $114.00 (Save $6.00)
     quota: 2500,
     branches: 3,
     salesReps: 6,
     managers: 3,
     accountants: 1,
     skus: 1500,
-    description: "3 branches · 1,500 items · 6 reps · 3 mgrs · 1 Lead Accountant · 2,500 ops · Full Vendor & AP Suite",
+    description: "3 branches · 1,500 items · 6 reps · 3 mgrs · 1 Lead Accountant · 2,500 ops · 1,000 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
   },
   scale_5000: {
     id: "scale_5000",
     name: "Scale",
-    ngnMonthly: 10000,
-    usdMonthly: 11.14,
-    ngnYearly: 114000, // ₦10,000 * 12 * 0.95 = ₦114,000 (Save ₦6,000)
-    usdYearly: 127.0, // $11.14 * 12 * 0.95 = $127.00 (Save $6.68)
+    ngnMonthly: 20000,
+    usdMonthly: 20.0,
+    ngnYearly: 228000, // ₦20,000 * 12 * 0.95 = ₦228,000 (Save ₦12,000)
+    usdYearly: 228.0, // $20.00 * 12 * 0.95 = $228.00 (Save $12.00)
     quota: 5000,
     branches: 5,
     salesReps: 10,
     managers: 5,
     accountants: 2,
     skus: 0,
-    description: "5 branches · Unlimited items · 10 reps · 5 mgrs · 2 Accountants (Lead & Deputy) · 5,000 ops · Full Vendor & AP Suite",
+    description: "5 branches · Unlimited items · 10 reps · 5 mgrs · 2 Accountants (Lead & Deputy) · 5,000 ops · 2,200 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
   },
 };
 

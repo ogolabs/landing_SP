@@ -74,24 +74,18 @@ export default function Home() {
                   <span className="relative inline-flex rounded-full h-2 w-2 xl:h-2.5 xl:w-2.5 bg-emerald-600" />
                 </span>
                 <span className="font-bold tracking-tight font-mono text-[10px] sm:text-[11px] xl:text-xs 2xl:text-sm uppercase text-center leading-normal flex flex-wrap justify-center items-center gap-x-1.5 xl:gap-x-2.5 gap-y-0.5">
-                  <span>Smart QR Receipts</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span className="text-blue-900 dark:text-blue-100 font-extrabold">Inventory &amp; Sales Book</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span>Vendor AP Bills</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span>Package Tracking</span>
+                  <span className="text-blue-900 dark:text-blue-100 font-extrabold">AI-Powered Retail OS</span>
                 </span>
               </div>
 
               {/* Master Pitch Headline */}
               <h1 className="text-2xl sm:text-4xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-extrabold tracking-tight text-slate-900 dark:text-white font-display leading-[1.12] sm:leading-[1.08] xl:leading-[1.04] wrap-break-word">
-                Record sales, track inventory, manage vendor bills, and verify shipments.
+                AI-powered sales, inventory, vendor bills, and verified shipments.
               </h1>
 
               {/* Sub-headline */}
               <p className="text-base sm:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl lg:max-w-3xl xl:max-w-4xl 2xl:max-w-5xl mx-auto font-normal">
-                Switch to <span className="font-bold text-slate-900 dark:text-white">SellerPadi</span> for smart QR receipts, multi-branch stock control, and vendor accounts payable. Replace lost paper slips, supplier payment confusion, and unverified deliveries with verified digital records for your store.
+                Switch to <span className="font-bold text-slate-900 dark:text-white">SellerPadi</span> — the AI-powered retail operating system with <span className="font-semibold text-slate-900 dark:text-white">Àjọkẹ́</span>, your built-in AI voice assistant. Record sales, restocks, transfers, and expenses just by speaking, backed by smart QR receipts, multi-branch stock control, and verified deliveries.
               </p>
 
               {/* Action CTAs */}
