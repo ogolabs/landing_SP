@@ -41,11 +41,11 @@ const metadataBase = getMetadataBaseUrl();
 export const metadata: Metadata = {
   metadataBase,
   title: {
-    default: "SellerPadi — Record Sales, Manage Staff & Track Shipments",
+    default: "SellerPadi — AI-Powered Retail Operating System for Growing Stores",
     template: "%s | SellerPadi",
   },
   description:
-    "Record sales, manage staff, and track shipments. Switch to SellerPadi for smart QR receipts, digital sales books, debtor ledgers, and scratch-off PIN package tracking.",
+    "Record sales, restocks, transfers, and expenses by voice with Àjọkẹ́ — SellerPadi's multilingual AI store assistant. Built with smart QR receipts, multi-branch inventory, vendor AP, and verified package tracking.",
   keywords: [
     "smart QR receipts",
     "digital sales book",
