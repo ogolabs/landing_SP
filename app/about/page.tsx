@@ -15,33 +15,33 @@ export default function AboutPage() {
   const steps = [
     {
       num: "01",
+      title: "Àjọkẹ́ — Your Built-In AI Voice Operator",
+      desc: "Stop typing every sale, restock, and branch update manually. Tell Àjọkẹ́ what happened in 10 languages (including English, Pidgin, Yorùbá, Igbo, Hausa, and Swahili) to record 1-shot sales, bulk-update branch inventory, transfer stock, log expenses, and inspect live store metrics — with built-in CEO staff governance and zero voice audio storage.",
+    },
+    {
+      num: "02",
       title: "Fast Mobile Sales & Smart QR Receipts",
       desc: "Record customer sales in seconds from any smartphone or tablet. SellerPadi replaces fragile paper receipt printers with tamperproof digital receipts featuring scannable QR codes, payment tracking, and debtor ledgers.",
     },
     {
-      num: "02",
+      num: "03",
       title: "Multi-Branch Inventory & Stock Control",
       desc: "Manage product catalogs, track stock per retail branch, execute inter-branch transfers with unique transfer references, and export periodic valuation PDF reports (Daily, Weekly, Monthly, Yearly). Counter checkouts auto-deplete store inventory in real time, and audit voids restore stock safely.",
     },
     {
-      num: "03",
+      num: "04",
       title: "Tracked Shipments & Branded Dispatch Stickers",
       desc: "Dispatch retail deliveries with branded custom stickers and dual-layer QR shipping labels. Direct WhatsApp and Facebook QRs drive repeat customer orders, while confidential scratch-off PIN verification prevents dispatch rider theft or false delivery claims.",
     },
     {
-      num: "04",
+      num: "05",
       title: "Multi-Branch Operations & Team Roles",
       desc: "Collaborate seamlessly across multiple retail shops or pilot with 1 staff member at Main Store on our Free tier. Invite branch managers and sales reps via email with 6-digit PIN logins, keeping records role-scoped so staff only see what is attached to them.",
     },
     {
-      num: "05",
+      num: "06",
       title: "Wholesale Vendors & Accounts Payable (AP)",
       desc: "Maintain full wholesale supplier profiles with verified bank remittance details. Record purchase bills with automatic branch stock replenishment, track supplier debt across 30/60/90+ day aging maturity buckets, and compare item prices across vendors to safeguard store profit margins.",
-    },
-    {
-      num: "06",
-      title: "Permanent Audit Trails & Proof Records",
-      desc: "Every receipt issued, debtor settlement recorded, purchase bill logged, and package handover completed is certified with an immutable verification code, ensuring complete operational transparency for store owners.",
     },
   ];
 
