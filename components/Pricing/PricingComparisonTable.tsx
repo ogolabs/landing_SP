@@ -80,8 +80,8 @@ export default function PricingComparisonTable({
           free: "5 sessions trial",
           starter: "20 sessions/mo",
           growth: "50 sessions/mo",
-          business: "1,000 sessions/mo",
-          scale: "2,200 sessions/mo",
+          business: "250 sessions/mo",
+          scale: "550 sessions/mo",
         },
         {
           name: "Universal Overage Protection",

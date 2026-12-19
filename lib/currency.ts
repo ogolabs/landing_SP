@@ -335,7 +335,7 @@ export const PLAN_TIERS: Record<string, PlanTierConfig> = {
     managers: 3,
     accountants: 1,
     skus: 1500,
-    description: "3 branches · 1,500 items · 6 reps · 3 mgrs · 1 Lead Accountant · 2,500 ops · 1,000 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
+    description: "3 branches · 1,500 items · 6 reps · 3 mgrs · 1 Lead Accountant · 2,500 ops · 250 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
   },
   scale_5000: {
     id: "scale_5000",
@@ -350,7 +350,7 @@ export const PLAN_TIERS: Record<string, PlanTierConfig> = {
     managers: 5,
     accountants: 2,
     skus: 0,
-    description: "5 branches · Unlimited items · 10 reps · 5 mgrs · 2 Accountants (Lead & Deputy) · 5,000 ops · 2,200 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
+    description: "5 branches · Unlimited items · 10 reps · 5 mgrs · 2 Accountants (Lead & Deputy) · 5,000 ops · 550 Àjọkẹ́ AI Voice sessions/mo · Full Vendor & AP Suite",
   },
 };
 

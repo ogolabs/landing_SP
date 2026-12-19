@@ -189,7 +189,7 @@ export default function TermsOfServicePage() {
                     <td className="py-2.5 px-3">1,500 SKUs</td>
                     <td className="py-2.5 px-3 font-mono font-medium text-slate-900 dark:text-white">₦10,000 / mo &bull; ₦114,000 / yr</td>
                     <td className="py-2.5 px-3 font-mono font-medium text-slate-900 dark:text-white">$10.00 / mo &bull; $114.00 / yr</td>
-                    <td className="py-2.5 px-3">3 branches &bull; 3 managers &bull; 6 reps &bull; 1 Accountant &bull; 1,000 Àjọkẹ́ AI sessions/mo &bull; Full AP</td>
+                    <td className="py-2.5 px-3">3 branches &bull; 3 managers &bull; 6 reps &bull; 1 Accountant &bull; 250 Àjọkẹ́ AI sessions/mo &bull; Full AP</td>
                   </tr>
                   <tr>
                     <td className="py-2.5 px-3 font-semibold text-slate-900 dark:text-white">Scale 5,000</td>
@@ -197,7 +197,7 @@ export default function TermsOfServicePage() {
                     <td className="py-2.5 px-3">Unlimited SKUs</td>
                     <td className="py-2.5 px-3 font-mono font-medium text-slate-900 dark:text-white">₦20,000 / mo &bull; ₦228,000 / yr</td>
                     <td className="py-2.5 px-3 font-mono font-medium text-slate-900 dark:text-white">$20.00 / mo &bull; $228.00 / yr</td>
-                    <td className="py-2.5 px-3">5 branches &bull; 5 managers &bull; 10 reps &bull; 2 Accountants &bull; 2,200 Àjọkẹ́ AI sessions/mo &bull; Full AP</td>
+                    <td className="py-2.5 px-3">5 branches &bull; 5 managers &bull; 10 reps &bull; 2 Accountants &bull; 550 Àjọkẹ́ AI sessions/mo &bull; Full AP</td>
                   </tr>
                 </tbody>
               </table>
