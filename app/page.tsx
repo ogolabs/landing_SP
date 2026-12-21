@@ -137,14 +137,14 @@ export default function Home() {
         {/* Live Network Statistics Bar */}
         <LiveNetworkStats />
 
-        {/* Meet Àjọkẹ́ — AI Voice Operator Showcase */}
+        {/* Meet Àjọkẹ́ — AI Voice Agent Showcase */}
         <section className="py-14 sm:py-20 xl:py-24 bg-slate-50 dark:bg-slate-950 border-b border-slate-200/80 dark:border-slate-800/80">
           <div className="max-w-[1920px] 2xl:max-w-[2400px] w-full mx-auto px-4 sm:px-6 lg:px-12 xl:px-16 2xl:px-20">
             <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-10 xl:p-12 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div className="lg:col-span-7 space-y-4">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-800/60 text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-wider">
                   <Mic className="w-3.5 h-3.5" />
-                  <span>Built-In AI Voice Operator</span>
+                  <span>Built-In AI Voice Agent</span>
                 </span>
                 <h2 className="text-2xl sm:text-3xl xl:text-4xl font-extrabold text-slate-900 dark:text-white font-display tracking-tight">
                   Tired of typing every sale and restock by hand? Just tell Àjọkẹ́.
