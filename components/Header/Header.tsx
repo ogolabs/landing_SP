@@ -14,12 +14,21 @@ import {
   Truck,
   Building2,
   ShieldCheck,
+  Mic,
 } from "lucide-react";
 import ThemeToggle from "@/components/ThemeToggle/ThemeToggle";
 
 import { APP_BASE_URL, PARTNERS_BASE_URL } from "@/lib/config";
 
 export const FEATURE_LINKS = [
+  {
+    name: "Àjọkẹ́ AI Voice",
+    href: "/features/ai-voice",
+    badge: "AI Assistant",
+    description: "Hands-free 1-shot sales, bulk multi-branch restocks & live store intelligence in 10 languages.",
+    icon: Mic,
+    colorClass: "text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/60",
+  },
   {
     name: "Smart QR Receipts",
     href: "/features/sales-receipts",

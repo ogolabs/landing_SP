@@ -665,6 +665,13 @@ export default function PricingPage() {
               </div>
 
               <div className="space-y-2 xl:space-y-3">
+                <h4 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base xl:text-lg">How do Àjọkẹ́ AI Voice sessions work across plans?</h4>
+                <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
+                  Every plan includes Àjọkẹ́, your built-in multilingual AI voice assistant: 5 trial sessions on Free, 20/mo on Starter, 50/mo on Growth, 250/mo on Business, and 550/mo on Scale. Opening the widget costs 0 credits — a session only counts when you tap Speak. Yearly plans refresh cleanly every 30 days across all 12 months, and CEOs can set per-staff daily caps in Team Management.
+                </p>
+              </div>
+
+              <div className="space-y-2 xl:space-y-3">
                 <h4 className="font-bold text-slate-900 dark:text-white text-sm sm:text-base xl:text-lg">Can I change my plan or cancel at any time?</h4>
                 <p className="text-slate-600 dark:text-slate-400 leading-relaxed">
                   Yes. You can upgrade, switch tiers, or cancel your subscription at any time directly from your merchant settings. Changes apply seamlessly to your account.

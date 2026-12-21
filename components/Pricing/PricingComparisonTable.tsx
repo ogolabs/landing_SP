@@ -75,6 +75,15 @@ export default function PricingComparisonTable({
           scale: "Unlimited SKUs",
         },
         {
+          name: "Àjọkẹ́ Live AI Voice Assistant",
+          tooltip: "Multilingual voice recording for sales, restocks, transfers & expenses (resets monthly on yearly plans)",
+          free: "5 sessions trial",
+          starter: "20 sessions/mo",
+          growth: "50 sessions/mo",
+          business: "250 sessions/mo",
+          scale: "550 sessions/mo",
+        },
+        {
           name: "Universal Overage Protection",
           tooltip: "Store operations never halt when busy",
           free: "Hard Cap",

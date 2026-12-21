@@ -22,6 +22,7 @@ import {
   Boxes,
   Calendar,
   Handshake,
+  Mic,
 } from "lucide-react";
 
 export default function Home() {
@@ -74,24 +75,18 @@ export default function Home() {
                   <span className="relative inline-flex rounded-full h-2 w-2 xl:h-2.5 xl:w-2.5 bg-emerald-600" />
                 </span>
                 <span className="font-bold tracking-tight font-mono text-[10px] sm:text-[11px] xl:text-xs 2xl:text-sm uppercase text-center leading-normal flex flex-wrap justify-center items-center gap-x-1.5 xl:gap-x-2.5 gap-y-0.5">
-                  <span>Smart QR Receipts</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span className="text-blue-900 dark:text-blue-100 font-extrabold">Inventory &amp; Sales Book</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span>Vendor AP Bills</span>
-                  <span className="text-blue-400/80 dark:text-blue-500/80">·</span>
-                  <span>Package Tracking</span>
+                  <span className="text-blue-900 dark:text-blue-100 font-extrabold">AI-Powered Retail OS</span>
                 </span>
               </div>
 
               {/* Master Pitch Headline */}
               <h1 className="text-2xl sm:text-4xl lg:text-6xl xl:text-7xl 2xl:text-8xl font-extrabold tracking-tight text-slate-900 dark:text-white font-display leading-[1.12] sm:leading-[1.08] xl:leading-[1.04] wrap-break-word">
-                Record sales, track inventory, manage vendor bills, and verify shipments.
+                AI-powered sales, inventory, vendor bills, and verified shipments.
               </h1>
 
               {/* Sub-headline */}
               <p className="text-base sm:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl lg:max-w-3xl xl:max-w-4xl 2xl:max-w-5xl mx-auto font-normal">
-                Switch to <span className="font-bold text-slate-900 dark:text-white">SellerPadi</span> for smart QR receipts, multi-branch stock control, and vendor accounts payable. Replace lost paper slips, supplier payment confusion, and unverified deliveries with verified digital records for your store.
+                Switch to <span className="font-bold text-slate-900 dark:text-white">SellerPadi</span> — the AI-powered retail operating system with <span className="font-semibold text-slate-900 dark:text-white">Àjọkẹ́</span>, your built-in AI voice assistant. Record sales, restocks, transfers, and expenses just by speaking, backed by smart QR receipts, multi-branch stock control, and verified deliveries.
               </p>
 
               {/* Action CTAs */}
@@ -141,6 +136,77 @@ export default function Home() {
 
         {/* Live Network Statistics Bar */}
         <LiveNetworkStats />
+
+        {/* Meet Àjọkẹ́ — AI Voice Operator Showcase */}
+        <section className="py-14 sm:py-20 xl:py-24 bg-slate-50 dark:bg-slate-950 border-b border-slate-200/80 dark:border-slate-800/80">
+          <div className="max-w-[1920px] 2xl:max-w-[2400px] w-full mx-auto px-4 sm:px-6 lg:px-12 xl:px-16 2xl:px-20">
+            <div className="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-3xl p-6 sm:p-10 xl:p-12 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div className="lg:col-span-7 space-y-4">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200/80 dark:border-blue-800/60 text-xs font-bold text-blue-700 dark:text-blue-300 uppercase tracking-wider">
+                  <Mic className="w-3.5 h-3.5" />
+                  <span>Built-In AI Voice Operator</span>
+                </span>
+                <h2 className="text-2xl sm:text-3xl xl:text-4xl font-extrabold text-slate-900 dark:text-white font-display tracking-tight">
+                  Tired of typing every sale and restock by hand? Just tell Àjọkẹ́.
+                </h2>
+                <p className="text-xs sm:text-sm xl:text-base text-slate-600 dark:text-slate-400 leading-relaxed max-w-2xl">
+                  Built for busy CEOs, managers, and leads. Speak naturally in 10 languages — including English, Pidgin, Yorùbá, Igbo, Hausa, and Swahili — to record 1-shot sales, bulk-update branch inventory, transfer stock, log expenses, and check live store analytics. Voice is processed live and never stored.
+                </p>
+                <div className="flex flex-wrap items-center gap-3 pt-1">
+                  <Link
+                    href="/features/ai-voice"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs sm:text-sm font-bold transition-colors shadow-xs"
+                  >
+                    <span>Explore Àjọkẹ́ AI Voice</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                  <Link
+                    href="/pricing"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-xs sm:text-sm font-semibold transition-colors"
+                  >
+                    <span>Included on Every Plan</span>
+                  </Link>
+                </div>
+              </div>
+
+              <div className="lg:col-span-5 space-y-3">
+                {[
+                  {
+                    badge: "1-Shot Sale",
+                    quote: "\"Mr. Bola bought 2 Basmati Rice by transfer, walk-in, spot handover.\"",
+                    result: "Pre-fills cart, checks stock, ready for QR receipt",
+                  },
+                  {
+                    badge: "Bulk Branch Restock",
+                    quote: "\"Add 100 units each to all products in Lekki Store.\"",
+                    result: "Queues entire branch in 1 command with 1-tap confirm",
+                  },
+                  {
+                    badge: "Live CEO Intelligence",
+                    quote: "\"Check Main Store for items under 50 stock and what we did today.\"",
+                    result: "Instant live counts, stock value & daily recap",
+                  },
+                ].map((example) => (
+                  <div
+                    key={example.badge}
+                    className="rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 p-4 space-y-1.5"
+                  >
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+                      {example.badge}
+                    </span>
+                    <p className="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white">
+                      {example.quote}
+                    </p>
+                    <p className="text-[11px] text-emerald-700 dark:text-emerald-400 font-medium flex items-center gap-1.5">
+                      <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />
+                      <span>{example.result}</span>
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* Core Pillars Section */}
         <section className="py-16 sm:py-24 xl:py-32 bg-white dark:bg-slate-900 border-b border-slate-200/80 dark:border-slate-800/80">

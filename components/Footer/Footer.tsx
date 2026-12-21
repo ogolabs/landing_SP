@@ -110,6 +110,11 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-xs xl:text-sm font-medium text-slate-600 dark:text-slate-400">
               <li>
+                <Link href="/features/ai-voice" className="hover:text-blue-600 dark:hover:text-white transition-colors font-semibold text-blue-600 dark:text-blue-400">
+                  Àjọkẹ́ AI Voice Assistant
+                </Link>
+              </li>
+              <li>
                 <Link href="/features/sales-receipts" className="hover:text-blue-600 dark:hover:text-white transition-colors">
                   Smart QR Receipts &amp; Sales Book
                 </Link>

@@ -121,6 +121,9 @@ export default function PrivacyPolicyPage() {
               <p>
                 <strong>Confidential Scratch-Off PIN:</strong> Package dispatch PINs (<code className="font-mono text-xs">SP-XXXX</code>) remain strictly confidential between merchant and recipient. Public scan routes (<code className="font-mono text-xs">/scan/[id]</code>) never expose the inner PIN prior to physical doorstep verification.
               </p>
+              <p>
+                <strong>Ephemeral AI Voice Processing (Àjọkẹ́):</strong> When merchants or authorized staff use the Àjọkẹ́ Live AI Voice Assistant, microphone audio is streamed ephemerally in real time via short-lived, session-scoped tokens strictly to interpret store commands and pre-fill drafts on screen. SellerPadi <strong>does not record, archive, or store raw voice audio files</strong> on our servers, and no record is committed to your ledger until you explicitly review and tap Confirm.
+              </p>
             </div>
           </div>
 
