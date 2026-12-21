@@ -139,7 +139,7 @@ export default function AiVoiceFeaturePage() {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 border border-blue-200/70 dark:border-blue-800/60 text-blue-700 dark:text-blue-300 text-xs font-semibold">
             <Mic className="w-3.5 h-3.5" />
-            <span>Built-In AI Voice Operator</span>
+            <span>Built-In AI Voice Agent</span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white font-display max-w-4xl mx-auto leading-tight">

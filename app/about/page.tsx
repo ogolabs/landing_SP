@@ -15,7 +15,7 @@ export default function AboutPage() {
   const steps = [
     {
       num: "01",
-      title: "Àjọkẹ́ — Your Built-In AI Voice Operator",
+      title: "Àjọkẹ́ — Your Built-In AI Voice Agent",
       desc: "Stop typing every sale, restock, and branch update manually. Tell Àjọkẹ́ what happened in 10 languages (including English, Pidgin, Yorùbá, Igbo, Hausa, and Swahili) to record 1-shot sales, bulk-update branch inventory, transfer stock, log expenses, and inspect live store metrics — with built-in CEO staff governance and zero voice audio storage.",
     },
     {
